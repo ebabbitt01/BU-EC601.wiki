@@ -31,3 +31,5 @@
 * Lead design drawing and documentation effort
 * Lead hardware development of test station
 * Oversaw software team for Test Station Software development
+
+![System Diagram Test](https://github.com/ebabbitt01/BU-EC601/blob/master/Slide1.jpg)
