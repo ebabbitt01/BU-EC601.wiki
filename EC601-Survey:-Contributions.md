@@ -1,2 +1,15 @@
-# Systems Requirements Development
-## Derived Test Station Requirement in early stages of development from UUT requirements and interface, best practices, and customer flow down.
+## Program Management
+* Hosted daily morning status meetings to present problems, goals for the day, and current status.
+* Maintained schedule for project, allocating additional resources where necessary
+* Directed team in areas of priority dictated by deliverables, schedule, development risk, and cost
+
+## Systems Requirements Development
+* Derived Test Station Requirement in early stages of development from UUT requirements and interface, internal guidelines, best practices, and customer flow down.
+* Produced Requirements Trace-ability Matrix to capture implementation on requirements.
+* Maintained requirements document throughout development, procurement, and build.
+
+## Hardware Development
+* Investigated available products and technologies to best suite needs
+* Design goal to use Commercial Off the Shelf (COTS) parts when available and cost effective
+* Implement legacy designs and engineering assets in a coherent system
+* Developed verification tests to validate design and build.
