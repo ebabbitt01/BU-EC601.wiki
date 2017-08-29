@@ -1,4 +1,4 @@
-## Program Management
+## Program Management: Task Lead
 * Hosted daily morning status meetings to present problems, goals for the day, and current status.
 * Maintained schedule for project, allocating additional resources where necessary
 * Directed team in areas of priority dictated by deliverables, schedule, development risk, and cost
