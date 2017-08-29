@@ -13,3 +13,7 @@
 * Design goal to use Commercial Off the Shelf (COTS) parts when available and cost effective
 * Implement legacy designs and engineering assets in a coherent system
 * Developed verification tests to validate design and build.
+
+## Software Development
+* Oversaw Software design team, leading requirement and documentation reviews
+* Contributed to data analysis software effort
