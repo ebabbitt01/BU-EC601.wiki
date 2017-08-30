@@ -60,4 +60,4 @@ A dummy load was connected across the controller output, and the voltage drop ac
 ## Testing
 The implemented solution was tested against the TE requirements. Temperature stability, maximum current, heating/cooling cycles, etc. were tested.  The thermal ramp profile was specifically tested.
 
-See: [Thermal Controller Mod Unit Testing](https://github.com/ebabbitt01/BU-EC601/wiki/EC601-Survey:-Unit-Test)
+See: [Thermal Controller Mod Unit Testing](Thermoelectric Cooler (TEC) Driver Output Modification)
