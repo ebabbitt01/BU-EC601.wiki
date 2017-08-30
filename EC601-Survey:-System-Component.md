@@ -12,5 +12,6 @@ The following options were considered:
 1. Purchase a higher wattage controller for the resistive heaters.
 1. Replace the 40W resistive heater controller with the 225W controller.
 1. Amplify the existing controller output.
+1. Modify the fixture heaters
 
 ## Pros and Cons
