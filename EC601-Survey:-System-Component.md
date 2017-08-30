@@ -15,4 +15,4 @@ The following options were considered:
 1. Modify the fixture heaters
 
 ## Pros and Cons
-### Purchase a higher wattage controller for the resistive heaters.
+#### Purchase a higher wattage controller for the resistive heaters.
