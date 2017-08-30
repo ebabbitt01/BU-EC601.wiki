@@ -18,3 +18,15 @@ The following options were considered:
 #### Purchase a Higher Wattage Controller
 ##### Pros
 ##### Cons
+
+#### Replace 40W Controller with 225W Controller
+##### Pros
+##### Cons
+
+#### Amplify Output
+##### Pros
+##### Cons
+
+#### Modify Fixture Heaters
+##### Pros
+##### Cons
