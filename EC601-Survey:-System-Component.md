@@ -58,3 +58,6 @@ A voltage-programmable, high-current power supply was selected as an amplifier. 
 A dummy load was connected across the controller output, and the voltage drop across the load was used as the programmable voltage input to the amplifier/power supply.  The current limit of the controller was adjusted so as not exceed the programmable voltage range of the amplifier.
 
 ## Testing
+The implemented solution was tested against the TE requirements. Temperature stability, maximum current, heating/cooling cycles, etc. were tested.  The thermal ramp profile was specifically tested.
+
+See: [Thermal Controller Mod Unit Testing](https://github.com/ebabbitt01/BU-EC601/wiki/EC601-Survey:-Unit-Test)
