@@ -17,16 +17,44 @@ The following options were considered:
 ## Pros and Cons
 #### Purchase a Higher Wattage Controller
 ##### Pros
+* Fast
 ##### Cons
+* Price - generally price increases with wattage
+* Current stock of 40W controllers
 
 #### Replace 40W Controller with 225W Controller
 ##### Pros
+* Fast
+* No additional purchases required
+* Minimal modifications to existing TE
+* Existing stock could be utilized
 ##### Cons
+* Sacrifice control of TEC assembly
+* Modifications required to 225W output for use with heater (Non-COTS)
+* Extensive reliability testing required
 
 #### Amplify Output
 ##### Pros
+* Relatively cost effective
+* COTS solutions available
+* Minimal modifications to existing TE
 ##### Cons
+* Additional equipment to purchase
+* Space constraints in TE chassis
+* Loss of controller output monitoring capability
 
 #### Modify Fixture Heaters
 ##### Pros
+* Redesign could lead to future cost savings
+* Potentially 
 ##### Cons
+* Fixtures were legacy equipment, multiple fielded units would require re-work
+* Generally, heater power requirements fixed for fixture
+* Extensive reliability and qualification testing required
+
+## Selected Solution - External Controller Output Amplifier
+A voltage-programmable, high-current power supply was selected as an amplifier. The power supply was selected to have an current rating to at least meet the limit imposed by the slip rings. 
+
+A dummy load was connected across the controller output, and the voltage drop across the load was used as the programmable voltage input to the amplifier/power supply.  The current limit of the controller was adjusted so as not exceed the programmable voltage range of the amplifier.
+
+## Testing
