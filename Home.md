@@ -11,7 +11,7 @@
 
 ## Aircraft Electric Brake Test Station
 * Updated and maintained LabVIEW test software
-* Developed calibration equipment
+* Developed automated calibration equipment and procedure
 
 ## Aircraft Fuel Avionics Test Station
 * Developed Detection Threshold Test and hardware
