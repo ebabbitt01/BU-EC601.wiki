@@ -7,12 +7,12 @@ An external amplifier was added to the setup to supply power to the heaters. The
 
 ## Test:
 #### What is the amplifier response when the temperature set-point is below the measured value?
-* The default controller behavior is to output a negative voltage while heating, and a positive voltage while cooling. 
-* Since the heating elements are resistive, both heating and cooling functionality would cause the fixture temperature to rise.
+* The default controller behavior is to output a negative voltage while heating, and a positive voltage while cooling
+* Since the heating elements are resistive, both heating and cooling functionality would cause the fixture temperature to rise
 * The desired behavior with the amplifier installed is to have the output disabled while "cooling"
 
 ## Assertion:
-#### Amplifier output is off when the set-point is below the measured value.
+#### Amplifier output is off when the set-point is below the measured value
 
 ## Test Conditions ("Test Fixture")
 1. UUT(s) powered on
@@ -25,4 +25,4 @@ An external amplifier was added to the setup to supply power to the heaters. The
 1. Program set point to below measured temp
 1. Enable output
 1. Measure amplifier output
-1. Pass if output is off (0V).
+1. Pass if output is off (0V)
