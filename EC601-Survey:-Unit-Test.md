@@ -6,13 +6,13 @@ Temperature profile tests were requested after the initial hardware selection an
 An external amplifier was added to the setup to supply power to the heaters. The heating functionality was tested via a suite of tests - a single unit test is described below.
 
 ## Test:
-###### What is the amplifier response when the temperature set-point is below the measured value?
+#### What is the amplifier response when the temperature set-point is below the measured value?
 * The default controller behavior is to output a negative voltage while heating, and a positive voltage while cooling. 
 * Since the heating elements are resistive, both heating and cooling functionality would cause the fixture temperature to rise.
 * The desired behavior with the amplifier installed is to have the output disabled while "cooling"
 
 ## Assertion:
-Amplifier output is off when the set-point is below the measured value.
+#### Amplifier output is off when the set-point is below the measured value.
 
 ## Test Conditions ("Test Fixture")
 1. UUT(s) powered on
