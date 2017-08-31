@@ -20,4 +20,5 @@
 
 ## Software Development
 * Oversaw Software design team, leading requirement and documentation reviews
+ * Used GIT site to track status, issues, and comments
 * Contributed to data analysis software effort
