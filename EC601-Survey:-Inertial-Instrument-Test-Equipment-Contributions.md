@@ -5,8 +5,9 @@
 
 ## Systems Requirements Development
 * Derived Test Station Requirement in early stages of development from UUT requirements and interface, internal guidelines, best practices, and customer flow down.
-* Produced Requirements Trace-ability Matrix to capture implementation on requirements.
+* Produced Requirements Trace-ability Matrix to capture implementation of requirements.
 * Maintained requirements document throughout development, procurement, and build.
+** Test
 
 ## Hardware Development
 * Investigated available products and technologies to best suite needs
